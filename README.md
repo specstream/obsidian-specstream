@@ -7,6 +7,14 @@ Ask for any dataset in plain words, and SpecStream builds it from the entire liv
 - Source URL and read time on every value.
 - You see the price first and approve it with one click. You pay for each row delivered.
 
+## Three products
+
+| Product | What it does | Price |
+| --- | --- | --- |
+| Search API | `GET /v1/web-search`. The most accurate web search API in the world ([scores and method](https://specstream.ai/benchmarks)). | $5 per 1,000 searches |
+| Extract API | `POST /v1/extract`. The main text of up to 20 web pages, PDF, Word or Excel files a call. | $0.80 per 1,000 pages. A page with no text is not charged. |
+| Deep Search | Ask in plain words. Get every match on the live web, in structured rows. This plugin puts those rows in your note. | 5¢, 15¢ or $1 a row |
+
 ## What lands in your note
 
 A Markdown table with one column per fact you asked for, plus a Source column that links each row's page:
