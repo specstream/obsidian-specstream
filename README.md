@@ -123,3 +123,12 @@ The first version goes through the [Obsidian Community directory](https://commun
 ## License
 
 [MIT](LICENSE). Copyright SpecStream SAS.
+
+## Live Web Data Store and Market Reports
+
+Browse 58.9M+ instant CSV datasets ($29, $49, $99, and $249 USD, free 5 row sample CSV on every page, no account required):
+
+* [SpecStream Data Store](https://specstream.ai/data)
+* [Verified Market Reports](https://specstream.ai/reports)
+* [SaaS Subprocessors Directory](https://specstream.ai/data/subprocessors/vendor/openai)
+* [Companies Using Vercel](https://specstream.ai/data/companies-using/vercel)
